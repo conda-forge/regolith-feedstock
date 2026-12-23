@@ -1,4 +1,4 @@
-{% set python_min = "3.12" %}
+{% set python_min = "3.13" %}
 {% set name = "regolith" %}
 {% set version = "0.11.0" %}
 {% set sha256 = "3834ce5dca07ce06f4c6f34c72957994de1c28a94d9b308bd2b38f0e0e25240d" %}
@@ -28,13 +28,11 @@ requirements:
     - setuptools
     - ruamel.yaml
     - ruamel.yaml.clib
-    - bibtexparser
+    - bibtexparser >=2
     - docutils
     - jinja2
     - cerberus
     - flatten-dict
-    - xonsh
-    - rever
     - openpyxl
     - pypdf
     - nameparser
